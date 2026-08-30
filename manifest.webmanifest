@@ -1,0 +1,19 @@
+{
+  "name": "Mundo dos Desafios",
+  "short_name": "Desafios",
+  "description": "Jogo educativo de raciocínio, memória, matemática, palavras, atenção e estratégia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef5ff",
+  "theme_color": "#3559c7",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
